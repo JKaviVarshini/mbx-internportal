@@ -1,0 +1,6 @@
+{
+  "imports": {
+    "@supabase/supabase-js": "jsr:@supabase/supabase-js@2",
+    "word-extractor": "npm:word-extractor@1.0.4"
+  }
+}
